@@ -11,7 +11,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Giải nén UniChat.zip
-        run: unzip -q -o UniChat(1).zip
+        run: unzip -q -o UniChat (1).zip
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
